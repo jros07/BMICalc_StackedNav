@@ -1,0 +1,8 @@
+﻿<maui:MauiWinUIApplication
+    x:Class="lopezrjo_5_StackNavBMICalc.WinUI.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:maui="using:Microsoft.Maui"
+    xmlns:local="using:lopezrjo_5_StackNavBMICalc.WinUI">
+
+</maui:MauiWinUIApplication>
