@@ -21,7 +21,7 @@
                 Stroke="DarkGray"
                 StrokeShape="RoundRectangle 15"
                 VerticalOptions="Start"
-                Shadow="0 0 15 Black 0.8">
+                Shadow="0 0 10 Black 0.5">
 
             <VerticalStackLayout Spacing="12">
                 <Label x:Name="LblGender"
@@ -29,10 +29,11 @@
                        FontAttributes="Bold"
                        HorizontalOptions="Center"/>
                 <Label x:Name="LblBMI"
-                       FontSize="35"
+                       FontSize="40"
                        FontAttributes="Bold"
                        TextColor="DarkBlue"
-                       HorizontalOptions="Center"/>
+                       HorizontalOptions="Center"
+                       Padding="0, 20"/>
                 <Label x:Name="LblStatus"
                        FontSize="25"
                        FontAttributes="Bold"
@@ -51,7 +52,7 @@
                 Margin="3"
                 Clicked="BtnRecommendations_Clicked" />
 
-        <!-- Back Nav. Page 2 ->Page 1 - BMI Calculator -->
+        <!-- Back Nav. Page 2 -> Page 1 - BMI Calculator -->
         <Button Grid.Row="3"
                 Text="Back to Calculator"
                 FontSize="Medium"

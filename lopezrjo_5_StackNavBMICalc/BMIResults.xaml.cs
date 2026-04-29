@@ -20,9 +20,8 @@ public partial class BMIResults : ContentPage
 
         //Populate UI labels with results
         LblGender.Text = $"Gender: {_gender}";
-        LblBMI.Text = $"BMI: {bmi:F1}";
-        LblStatus.Text = $"Health Status: {_status}";
-
+        LblBMI.Text = $"BMI:  {bmi:F1}";
+        LblStatus.Text = $"Health Status:\n{_status}";
     }
 
     //Get gender specific health status based on BMI

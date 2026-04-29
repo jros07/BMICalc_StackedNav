@@ -49,60 +49,6 @@ public partial class BMICalculator : ContentPage
             return;
         }
 
-        /*
-        //Calculate BMI - imperial formula: BMI = (weight in pounds x 703) / (height in inches)^2) 
-        
-
-        string status = GetHealthStatus(_selectedGender, bmi);
-        string recommendations = GetRecommendation(status);
-
-        string message =
-            $"Gender: {_selectedGender}\n" +
-            $"BMI: {bmi:F1}\n" +
-            $"Health Status: {status}\n" +
-            $"Recommendation:\n {recommendations}"; */
-
         await Navigation.PushAsync(new BMIResults(_selectedGender, weight, height));
-
-        
     }
-
-    /*
-    
-
-    private static string GetRecommendation(string status) =>
-        status switch
-        {
-            "Underweight" =>
-                "  - Increase calorie intake with nutient -rich foods (e.g, nuts, lean protein, whole grains).\n" +
-                "  - Incorporate strenght trainign to build muscle mass.\n" +
-                "  - Consult a nutritionist if needed.",
-            "Normal weight" =>
-                "  - Maintain a balanced diet with proteins, healthy fats , and fiber.\n" +
-                "  - Stay physically active with at least 150 minutes of excersice per week.\n" +
-                "  - Keep regular check-ups to monitor overall health.",
-            "Overweight" =>
-                "  - Reduce processed foods and focus on portion control.\n" +
-                "  - Engage in regular aerobic excersice (e.g., jogging swimming) and strength training.\n" +
-                "  - Drink plenty of water and track your progress.",
-            "Obese" =>
-                "  - Consult a doctor for personalized guidance.\n" +
-                "  - Start with a low-impact excersices (e.g., walking, cycling).\n" +
-                "  - Follow a structured weight-loss meal plan and consider behavioral therapy for lifestyle changes.\n" +
-                "  - Aviod sugary drinks and maintain a consistent sleep schedule.",
-
-            _ => string.Empty
-        };
-
-    private void ResetForm()
-    {
-        _selectedGender = null;
-
-        BorderMale.Shadow.Brush = _defaultBrush;
-        BorderFemale.Shadow.Brush = _defaultBrush;
-
-        SliderHeight.Value = 50;
-        SliderWeight.Value = 90;
-    }
-    */
 }
