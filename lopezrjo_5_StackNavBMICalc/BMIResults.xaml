@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="lopezrjo_5_StackNavBMICalc.BMIResults"
+             Title="BMI Results">
+
+    <Grid RowDefinitions="Auto, *, Auto, Auto"
+          Padding="20"
+          RowSpacing="18">
+
+        <!-- Title -->
+        <Label Grid.Row="0"
+           Text="Your BMI Results"
+           FontSize="35"
+           FontAttributes="Bold"
+           HorizontalOptions="Center"/>
+
+        <!-- BMI Results card -->
+        <Border Grid.Row="1"
+                Padding="20,50"
+                Stroke="DarkGray"
+                StrokeShape="RoundRectangle 15"
+                VerticalOptions="Start"
+                Shadow="0 0 15 Black 0.8">
+
+            <VerticalStackLayout Spacing="12">
+                <Label x:Name="LblGender"
+                       FontSize="25"
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center"/>
+                <Label x:Name="LblBMI"
+                       FontSize="35"
+                       FontAttributes="Bold"
+                       TextColor="DarkBlue"
+                       HorizontalOptions="Center"/>
+                <Label x:Name="LblStatus"
+                       FontSize="25"
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+        </Border>
+
+        <!-- Forward Nav. Page 2 -> Page 3 - Health Recommendations -->
+        <Button Grid.Row="2"
+                Text="View Health Recommendations"
+                FontSize="Medium"
+                FontAttributes="Bold"
+                CornerRadius="30"
+                BackgroundColor="Black"
+                TextColor="White"
+                Margin="3"
+                Clicked="BtnRecommendations_Clicked" />
+
+        <!-- Back Nav. Page 2 ->Page 1 - BMI Calculator -->
+        <Button Grid.Row="3"
+                Text="Back to Calculator"
+                FontSize="Medium"
+                FontAttributes="Bold"
+                CornerRadius="30"
+                BackgroundColor="Transparent"
+                TextColor="Black"
+                BorderColor="Black"
+                BorderWidth="1"
+                Margin="0,0,0,5"                
+                Clicked="BtnBack_Clicked"/>
+    </Grid>
+</ContentPage>

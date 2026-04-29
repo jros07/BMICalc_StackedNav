@@ -11,7 +11,7 @@ namespace lopezrjo_5_StackNavBMICalc
 
         protected override Window CreateWindow(IActivationState? activationState)
         {
-            return new Window(new BMICalculator());
+            return new Window(new NavigationPage(new BMICalculator()));
         }
     }
 }

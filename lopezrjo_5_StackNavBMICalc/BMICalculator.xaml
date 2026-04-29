@@ -9,7 +9,8 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="lopezrjo_5_StackNavBMICalc.BMICalculator"
-             Title="BMI Calculator">
+             Title="BMI Calculator"
+             NavigationPage.HasNavigationBar="False">
 
     <Grid RowDefinitions="Auto, *, Auto, Auto, Auto"
       Padding="20"
@@ -32,7 +33,7 @@
                 Padding="15"
                 Stroke="Black"
                 StrokeShape="RoundRectangle 15"
-                Shadow="0 0 15 Black 0.8"
+                Shadow="0 0 10 Black 0.5"
                 BackgroundColor="White">
                 <VerticalStackLayout Spacing="5" VerticalOptions="Center">
                     <Image Source="male.png" 

@@ -49,8 +49,9 @@ public partial class BMICalculator : ContentPage
             return;
         }
 
+        /*
         //Calculate BMI - imperial formula: BMI = (weight in pounds x 703) / (height in inches)^2) 
-        double bmi = (weight * 703.0) / Math.Pow(height, 2);
+        
 
         string status = GetHealthStatus(_selectedGender, bmi);
         string recommendations = GetRecommendation(status);
@@ -59,31 +60,15 @@ public partial class BMICalculator : ContentPage
             $"Gender: {_selectedGender}\n" +
             $"BMI: {bmi:F1}\n" +
             $"Health Status: {status}\n" +
-            $"Recommendation:\n {recommendations}";
+            $"Recommendation:\n {recommendations}"; */
 
-        await DisplayAlertAsync("Your Calculated BMI Results are:", message, "OK");
+        await Navigation.PushAsync(new BMIResults(_selectedGender, weight, height));
 
-        //Reset form
-        ResetForm();
+        
     }
 
-    private static string GetHealthStatus(string gender, double bmi)
-    {
-        if (gender == "Male") //Male
-        {
-            if (bmi < 18.5) return "Underweight";
-            else if (bmi < 25) return "Normal weight";
-            else if (bmi < 30) return "Overweight";
-            else return "Obese";
-        }
-        else //Female
-        {
-            if (bmi < 18) return "Underweight";
-            else if (bmi < 24) return "Normal weight";
-            else if (bmi < 29) return "Overweight";
-            else return "Obese";
-        }
-    }
+    /*
+    
 
     private static string GetRecommendation(string status) =>
         status switch
@@ -119,4 +104,5 @@ public partial class BMICalculator : ContentPage
         SliderHeight.Value = 50;
         SliderWeight.Value = 90;
     }
+    */
 }
